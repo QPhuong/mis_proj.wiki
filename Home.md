@@ -6,23 +6,6 @@ Welcome to the mis_proj wiki!
 <a name="how_to_install"/>
 #How to install
 
-a
-a
-a
-a
-a
-a
-
-a
-a
-a
-a
-
-a
-a
-a
-a
-
 <a name="main_feature"/>
 #Main features
 
